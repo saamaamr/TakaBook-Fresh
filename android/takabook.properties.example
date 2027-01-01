@@ -1,0 +1,3 @@
+# Example values for compiling only. Replace both for a working service.
+TAKABOOK_ORIGIN=https://example.test
+TAKABOOK_GOOGLE_CLIENT_ID=000000-test.apps.googleusercontent.com

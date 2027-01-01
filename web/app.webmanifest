@@ -1,0 +1,48 @@
+{
+  "id": "/",
+  "name": "TakaBook",
+  "short_name": "TakaBook",
+  "description": "Track daily spending, bills, transfers and budgets in your ledger currency.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#087967",
+  "lang": "en",
+  "categories": [
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add expense",
+      "url": "/?add=expense"
+    },
+    {
+      "name": "Add income",
+      "url": "/?add=income"
+    },
+    {
+      "name": "Transfer",
+      "url": "/?add=transfer"
+    }
+  ]
+}

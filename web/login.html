@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sign in · TakaBook Fresh</title>
+  <link rel="icon" href="/icon-192.png">
+  <meta name="theme-color" content="#006a58">
+  <style>
+    @font-face{font-family:Geist;src:url(/geist-latin.woff2);font-display:swap}
+    *{box-sizing:border-box}
+    body{margin:0;font:16px/1.5 Geist,system-ui,sans-serif;color:#172d37;background:linear-gradient(130deg,#e4f3ee,#f6f8fa 50%,#ebf2f6)}
+    main{min-height:100vh;min-height:100svh;display:grid;place-items:center;grid-template-columns:minmax(0,1fr);padding:16px}
+    section{width:min(100%,430px);padding:clamp(20px,5vw,36px);background:white;border:1px solid #dce7e4;border-radius:26px;box-shadow:0 10px 42px #143c3310}
+    header{display:flex;align-items:center;gap:14px}
+    img{border-radius:14px}
+    h1{margin:0;font-size:32px;letter-spacing:-1.5px;line-height:1.15}
+    h2{margin:0;font-size:18px;letter-spacing:-.4px}
+    p{color:#506671;margin:17px 0 20px}
+    a{color:#086655;font-weight:500;text-underline-offset:3px}
+    a:focus-visible{outline:3px solid #1da389;outline-offset:3px}
+    a:hover{color:#00463a}
+    #signInButton{display:flex;justify-content:center;min-height:40px}
+    #switch,#privacy{display:block;text-align:center;font-size:14px;padding:10px 0}
+    #switch[hidden],#loginStatus:empty{display:none}
+    #loginStatus,noscript{font-size:14px;margin:8px 0;color:#973324}
+    footer{border-top:1px solid #dce7e4;margin-top:12px;padding-top:20px}
+    footer p{font-size:15px;margin:6px 0 16px}
+    .fresh{background:#007661;border-radius:12px;display:block;padding:13px 8px;color:white;text-align:center;font-size:15px;font-weight:600;text-decoration:none}
+    .fresh:hover{color:white;background:#005c4e}
+    #privacy{margin-top:6px;padding-bottom:0}
+    @media(max-width:360px){main{padding:10px}section{padding:16px}h1{font-size:28px}}
+  </style>
+  <script src="/login.js" defer></script>
+  <script src="https://accounts.google.com/gsi/client" defer></script>
+</head>
+<body>
+  <main>
+    <section>
+      <header><img src="/icon-192.png" alt="" width="52" height="52"><h1>TakaBook Fresh</h1></header>
+      <p>Sign in to open your private ledger. Use the same Google account on your phone to sync automatically.</p>
+      <div id="signInButton">
+        <div id="g_id_onload" data-client_id="CLIENT_ID_HERE" data-ux_mode="popup" data-use_fedcm_for_button="true" data-callback="openLedger" data-nonce="NONCE_HERE" data-auto_prompt="false"></div>
+        <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-size="large" data-width="268" data-text="signin_with"></div>
+      </div>
+      <noscript>Enable JavaScript to sign in with Google.</noscript>
+      <p id="loginStatus" role="status"></p>
+      <a id="switch" hidden></a>
+      <!-- ANDROID_START -->
+      <footer>
+        <h2>TakaBook Fresh for Android</h2>
+        <p>Use your Google account to sync with the web app, or start offline on your phone.</p>
+        <a class="fresh" href="/TakaBook-Fresh.apk" download>Download Fresh for Android</a>
+      </footer>
+      <!-- ANDROID_END -->
+      <a id="privacy" href="/privacy">Privacy and data</a>
+    </section>
+  </main>
+</body>
+</html>

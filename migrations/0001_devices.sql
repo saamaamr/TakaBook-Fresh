@@ -1,0 +1,1 @@
+CREATE TABLE devices (hash TEXT PRIMARY KEY, owner TEXT NOT NULL, expires INTEGER NOT NULL);

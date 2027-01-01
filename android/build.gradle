@@ -1,0 +1,67 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'com.android.application' version '8.9.1'
+}
+
+// These public values are embedded in the APK. Do not put credentials here.
+def config = new Properties()
+def localConfig = file('takabook.properties')
+if (localConfig.isFile()) {
+    localConfig.withInputStream { config.load(it) }
+}
+def setting = { String key ->
+    def value = providers.environmentVariable(key).orNull ?: config.getProperty(key)
+    if (!value?.trim()) {
+        throw new GradleException("Set $key or copy takabook.properties.example to takabook.properties")
+    }
+    value.trim()
+}
+def origin = setting('TAKABOOK_ORIGIN').replaceFirst('/+$', '')
+def uri = new URI(origin)
+if (uri.scheme != 'https' || !uri.host || uri.userInfo != null || uri.path || uri.query != null || uri.fragment != null) {
+    throw new GradleException('TAKABOOK_ORIGIN must be an HTTPS origin without a path, query or credentials.')
+}
+def clientId = setting('TAKABOOK_GOOGLE_CLIENT_ID')
+if (!(clientId ==~ /[A-Za-z0-9-]+[.]apps[.]googleusercontent[.]com/)) {
+    throw new GradleException('Set TAKABOOK_GOOGLE_CLIENT_ID to the web OAuth client ID used by the server.')
+}
+def releaseInfo = new JsonSlurper().parse(file('fresh-version.json'))
+
+android {
+    namespace 'app.takabook.fresh'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    buildFeatures { buildConfig true }
+    defaultConfig {
+        applicationId 'app.takabook.fresh'
+        minSdk 26
+        targetSdk 35
+        versionCode releaseInfo.versionCode
+        versionName releaseInfo.versionName
+        buildConfigField 'String', 'TAKABOOK_ORIGIN', JsonOutput.toJson(origin)
+        buildConfigField 'String', 'GOOGLE_CLIENT_ID', JsonOutput.toJson(clientId)
+    }
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src']
+            res.srcDirs = ['res']
+            assets.srcDirs = []
+        }
+        test.java.srcDirs = ['tests']
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.15.0'
+    implementation 'androidx.credentials:credentials:1.5.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.5.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+    testImplementation 'junit:junit:4.13.2'
+}

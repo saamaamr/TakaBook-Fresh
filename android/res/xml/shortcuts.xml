@@ -1,0 +1,23 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="expense" android:enabled="true"
+        android:icon="@drawable/expense" android:shortcutShortLabel="@string/expense"
+        android:shortcutLongLabel="@string/add_expense">
+        <intent android:action="app.takabook.fresh.EXPENSE"
+            android:targetPackage="app.takabook.fresh"
+            android:targetClass="app.takabook.fresh.TakaBookActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="income" android:enabled="true"
+        android:icon="@drawable/income" android:shortcutShortLabel="@string/income"
+        android:shortcutLongLabel="@string/add_income">
+        <intent android:action="app.takabook.fresh.INCOME"
+            android:targetPackage="app.takabook.fresh"
+            android:targetClass="app.takabook.fresh.TakaBookActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="transfer" android:enabled="true"
+        android:icon="@drawable/transfer" android:shortcutShortLabel="@string/transfer"
+        android:shortcutLongLabel="@string/add_transfer">
+        <intent android:action="app.takabook.fresh.TRANSFER"
+            android:targetPackage="app.takabook.fresh"
+            android:targetClass="app.takabook.fresh.TakaBookActivity" />
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,117 @@
+/* Transaction and monthly reminder editor */
+dialog:has(#entry){width:min(510px,96vw);scrollbar-width:thin}
+dialog:has(#entry) .modalHd{padding-block:14px}
+dialog:has(#entry) .modalBody{padding-block:14px 19px}
+#entry .tabs{background:#f0f5f5}
+#entry .tabs button{
+  display:inline-flex;justify-content:center;align-items:center;gap:6px;
+  color:#526774;height:37px;font-weight:590
+}
+#entry .tabs button:not(.selected):hover{background:#fff}
+#entry .tabs .selected{background:var(--green);color:#fff;box-shadow:none}
+#entry .amountInput{border:0;padding:10px 0 1px;gap:8px}
+#entry .amountInput .isoAmount{font-size:17px;letter-spacing:0}
+#entry .amountInput input{min-width:0}
+#entry .amountInput input{height:44px;caret-color:var(--green)}
+#entry .amountInput input:focus-visible{outline:0;box-shadow:inset 0 -2px #b2ded4;border-radius:0}
+#entry .amountInput input::placeholder{color:#84949e}
+#entry .amountInput .iconBtn{height:41px;width:41px;color:var(--green);background:var(--soft);border-radius:11px}
+#entry .amountInput .iconBtn[aria-expanded=true]{background:var(--green);color:white}
+#entry #calculated{font-size:12px;line-height:17px;padding:0 0 9px;color:#607483}
+#entry #calculated.in{font-weight:600;color:var(--green)}
+#entry #calculated.out{color:#ad3040}
+#keypad{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;
+  margin-bottom:12px;scroll-margin:10px
+}
+#keypad button{
+  display:grid;place-items:center;height:clamp(39px,5.4dvh,44px);border-radius:10px;background:#f1f5f7;
+  font-size:18px;font-weight:550;font-variant-numeric:tabular-nums
+}
+#keypad .clear{color:#b12b40;background:#fff0f1;font-size:15px}
+#keypad .operation{background:var(--soft);color:#006854;font-size:20px}
+#keypad .equals{background:#d6eee9;color:#006854;font-size:21px}
+#keypad .done{grid-column:span 2;background:var(--green);color:white;font-size:15px}
+#keypad button:hover{filter:brightness(.96)}
+#keypad button:active{filter:brightness(.9)}
+.entryDue{display:block;font-size:13px;margin-bottom:6px}
+.entryWhen{
+  display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:6px;
+  color:var(--green);margin-bottom:12px
+}
+.entryDay{
+  display:grid;grid-template-columns:40px 1fr 40px;background:#f1f6f6;
+  border-radius:11px;min-width:0
+}
+.entryWhen label,.entryWhen button{border-radius:10px;min-height:41px;color:inherit}
+.entryDay button{width:100%}
+.entryWhen label,.entryWhen .link{
+  position:relative;align-items:center;justify-content:center;flex-direction:row;
+  font-size:13px;white-space:nowrap;font-weight:590
+}
+.entryWhen>label,.entryWhen .link{padding-inline:12px;background:#f1f6f6}
+.entryWhen .link{background:var(--soft)}
+.entryWhen label time{color:#253e46}
+.entryDay time[data-weekday]:not([data-weekday=""])::before{content:attr(data-weekday) ", "}
+.entryWhen input{position:absolute;inset:0;height:100%;cursor:pointer;opacity:0;font-size:16px}
+.entryWhen input:focus-visible{opacity:1;background:#fff;font-size:13px;padding:0 3px}
+.entryWhen label:hover,.entryWhen button:enabled:hover{background:#dcefea}
+#entry .fields{gap:10px 12px}
+#entry .pickerTitle{min-height:20px}
+#entry .fields input:not([type=checkbox]){height:42px;font-size:15px}
+#entry .party{line-height:20px}
+#entry .party>span{position:relative;display:flex;align-items:center}
+#entry .party svg{position:absolute;left:11px;color:#627581;pointer-events:none}
+#entry .party input{padding-inline:34px 8px;text-overflow:ellipsis}
+#entry .entryOptions{row-gap:0;margin:8px 0}
+#entry .check{cursor:pointer;min-height:34px;font-weight:480;line-height:1.35}
+#entry .check input{flex-shrink:0;cursor:pointer}
+#entry .entryOptions .link{min-height:34px}
+#entry small{font-size:12px;line-height:1.4;color:#546c78}
+#entry .reminderHint{margin:0 0 5px 25px}
+#entry .entryOptions:has([name=monthly]:not(:checked)) .reminderHint{display:none}
+#entry .entryFlags{
+  display:flex;align-items:center;gap:0 18px;flex-wrap:wrap;border-radius:10px;
+  padding:5px 12px;background:#f1f6f6
+}
+.entryFlags span{color:#526774;font-size:12px;font-weight:580}
+#entry .modalFoot{margin-top:15px}
+#entry .modalFoot .btn{flex:1}
+#entry .modalFoot .iconBtn{width:40px;height:40px}
+@media(max-width:490px){
+  dialog:has(#entry){max-height:96dvh}
+  dialog:has(#entry) .modalHd{padding:11px 15px}
+  dialog:has(#entry) .modalHd h2{font-size:18px}
+  dialog:has(#entry) .modalBody{padding:12px 14px 15px}
+  #entry .tabs button{gap:4px}
+  #entry .amountInput{padding:7px 0 0}
+  #entry .amountInput input{font-size:29px}
+  .entryWhen{gap:5px}
+  .entryDay{grid-template-columns:34px 1fr 34px}
+  .entryWhen>label,.entryWhen .link{padding-inline:8px}
+  .entryWhen label,.entryWhen .link{font-size:12px;gap:4px}
+  #entry .fields{column-gap:9px}
+  #entry .fields input:not([type=checkbox]){font-size:16px}
+  #entry .entryFlags{column-gap:12px;padding-inline:10px}
+  #entry .modalFoot .btn{padding-inline:5px}
+}
+@media(max-width:405px){
+  .entryDay time::before{display:none}
+  #entry .entryFlags{justify-content:space-between;column-gap:5px;padding-inline:8px}
+  #entry .check{font-size:12px;gap:6px}
+  #entry .entryOptions{margin:5px 0}
+}
+@media(max-width:360px){
+  .entryDay{grid-template-columns:30px 1fr 30px}
+  .entryWhen>label,.entryWhen .link{padding-inline:6px}
+  .entryWhen label svg,#entry .tabs svg{display:none}
+  #entry .entryFlags{padding-block:7px 3px;gap:0 9px;justify-content:flex-start}
+  #entry .entryFlags span{width:100%}
+  #entry .modalFoot{gap:5px}
+  #entry .modalFoot .btn{font-size:11px}
+}
+/* Keep Close within reach as the keypad expands and the form scrolls. */
+@media(min-height:560px){
+  dialog:has(#entry){scroll-padding-top:65px}
+  dialog:has(#entry)>.modalHd{position:sticky;top:0;z-index:12;background:#fff}
+}

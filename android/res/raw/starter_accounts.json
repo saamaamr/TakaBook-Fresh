@@ -1,0 +1,4 @@
+{
+  "bd": ["Cash", "Bank", "bKash", "Nagad", "Rocket", "Savings"],
+  "international": ["Cash", "Bank", "Savings", "Credit Card", "Digital Wallet"]
+}

@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+build/
+out/
+*.iml
+local.properties
+takabook.properties
+*.keystore
+*.jks
+*.p12
+*.apk
+*.aab
+*.apks
+*.pem
+google-services.json

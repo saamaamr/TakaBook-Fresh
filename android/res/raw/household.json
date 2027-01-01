@@ -1,0 +1,40 @@
+{
+  "expense": {
+    "Food": ["Breakfast", "Office lunch", "School tiffin", "Tea & biscuits", "Snacks", "Restaurant meal", "Food delivery", "Sweets & mishti"],
+    "Groceries": ["Monthly bazar", "Kacha bazar", "Rice", "Atta", "Masoor dal", "Soybean oil", "Mustard oil", "Fish", "Chicken", "Beef", "Eggs", "Vegetables", "Potatoes", "Onions", "Ginger & garlic", "Spices", "Fruit", "Milk", "Tea leaves", "Sugar", "Salt"],
+    "House Rent": ["Monthly rent", "Building service charge", "Parking rent", "Lift maintenance"],
+    "Bills": ["Electricity", "Prepaid meter recharge", "Water bill", "Piped gas", "LPG cylinder", "Broadband internet", "Cable TV", "Waste collection"],
+    "Mobile & data": ["Mobile recharge", "Internet pack", "Minute pack", "Postpaid bill", "SIM replacement"],
+    "Transportation": ["Rickshaw fare", "Bus fare", "CNG fare", "Auto-rickshaw fare", "Metro Rail fare", "MRT pass recharge", "Ride sharing", "Train ticket", "Launch ticket", "Ferry fare", "Office transport"],
+    "Car/Motor/Cycle": ["Petrol", "Octane", "Diesel", "CNG refuelling", "Servicing", "Engine oil", "Spare parts", "Parking fee", "Bridge toll", "Tax token renewal"],
+    "Education": ["School fees", "Admission fees", "Private tuition", "Coaching fees", "Books & notebooks", "Stationery", "School uniform", "School van", "Exam fees", "Printing & photocopy", "College fees", "University fees"],
+    "Medical": ["Doctor visit", "Medicines", "Diagnostic tests", "Hospital bill", "Dental care", "Eye checkup", "Glasses", "Vaccination", "Maternity care", "Ambulance"],
+    "Baby Items": ["Diapers", "Baby wipes", "Baby food", "Formula milk", "Baby toiletries", "Baby clothes", "Toys", "Daycare"],
+    "Cleaning Items": ["Laundry detergent", "Dishwashing liquid", "Floor cleaner", "Toilet cleaner", "Broom & mop", "Mosquito repellent", "Tissue paper"],
+    "Living": ["House help salary", "Caretaker tip", "Drinking water jar", "Kitchen utensils", "Bedding", "Furniture", "Household appliances", "Moving costs"],
+    "Home repairs": ["Plumbing", "Electrical work", "AC servicing", "Fridge repair", "Fan repair", "Water filter replacement", "IPS battery", "Painting"],
+    "Clothing/Beauty": ["Saree", "Salwar kameez", "Panjabi", "Shirts & trousers", "Children's clothing", "Tailoring", "Shoes & sandals", "Laundry", "Haircut", "Salon"],
+    "Personal care": ["Soap", "Shampoo", "Toothpaste", "Hair oil", "Sanitary products", "Skin care", "Shaving supplies"],
+    "Family support": ["Parents' allowance", "Village home expenses", "Sibling support", "Children's pocket money", "Elder care"],
+    "Festivals": ["Iftar", "Sehri", "Eid shopping", "Eid salami", "Qurbani share", "Durga Puja", "Pohela Boishakh", "Christmas celebration"],
+    "Social": ["Wedding gift", "Birthday gift", "Guests at home", "Family gathering", "Community event"],
+    "Charity": ["Zakat", "Fitra", "Sadaqah", "Religious donation", "Relief fund", "Community support"],
+    "Fee": ["bKash cash-out fee", "Nagad cash-out fee", "Rocket cash-out fee", "Send money fee", "Bank service charge", "ATM fee", "Card annual fee", "SMS banking fee"],
+    "Documents & taxes": ["Passport fee", "NID correction", "Birth registration", "Driving licence renewal", "Income tax", "Holding tax", "Land tax"],
+    "Insurance": ["Life insurance premium", "Health insurance premium", "Vehicle insurance premium"],
+    "Entertainment": ["Family outing", "Park entry", "Cinema tickets", "Streaming subscription", "Children's play zone", "Sports"],
+    "Travel": ["Trip to village", "Eid travel", "Intercity bus ticket", "Air ticket", "Hotel stay", "Meals on the road", "Sightseeing"]
+  },
+  "income": {
+    "Salary": ["Monthly salary", "Overtime pay", "Salary arrears", "Transport allowance", "Medical allowance", "House rent allowance"],
+    "Bonus": ["Eid bonus", "Festival bonus", "Boishakhi bonus", "Performance bonus", "Yearly incentive"],
+    "Business": ["Shop sales", "Online sales", "Home catering", "Tailoring income", "Sales commission"],
+    "Freelance": ["Client payment", "Project milestone", "Consulting fee", "Part-time work"],
+    "Tuition": ["Home tuition", "Coaching class", "Online tuition"],
+    "Remittance": ["Overseas remittance", "Remittance incentive", "Family support received"],
+    "Rental income": ["Flat rent", "Shop rent", "Sublet rent", "Land lease"],
+    "Interest": ["Savings account interest", "FDR interest", "DPS profit", "Sanchayapatra profit"],
+    "Refund": ["Purchase refund", "Expense reimbursement", "Medical reimbursement", "Tax refund"],
+    "Gifts & allowances": ["Eid salami received", "Gift money", "Scholarship", "Stipend", "Pension"]
+  }
+}

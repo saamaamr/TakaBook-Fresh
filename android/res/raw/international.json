@@ -1,0 +1,40 @@
+{
+  "expense": {
+    "Food": ["Breakfast", "Lunch", "Dinner", "Coffee", "Snacks", "Restaurant meal", "Takeaway", "Food delivery"],
+    "Groceries": ["Weekly shopping", "Bread", "Rice", "Pasta", "Cereal", "Flour", "Eggs", "Milk", "Cheese", "Fruit", "Vegetables", "Fish", "Meat", "Cooking oil", "Tea & coffee", "Bottled water"],
+    "Housing": ["Rent", "Mortgage payment", "Property management fee", "Building maintenance", "Storage rental"],
+    "Utilities": ["Electricity", "Water", "Gas", "Heating", "Waste collection", "Sewerage"],
+    "Phone & internet": ["Mobile plan", "Mobile top-up", "Home internet", "Data roaming", "Landline"],
+    "Transportation": ["Bus fare", "Subway fare", "Train ticket", "Tram fare", "Transit pass", "Taxi", "Ride sharing", "Bike rental", "Ferry ticket"],
+    "Vehicle": ["Fuel", "EV charging", "Parking", "Road tolls", "Servicing", "Repairs", "Tyres", "Registration", "Car wash"],
+    "Health": ["Doctor visit", "Medicine", "Lab tests", "Dental care", "Eye care", "Hospital bill", "Physiotherapy", "Mental health care"],
+    "Education": ["Tuition fees", "School supplies", "Textbooks", "Online course", "Exam fees", "School transport", "Student accommodation"],
+    "Childcare": ["Daycare", "Babysitter", "Baby food", "Diapers", "Toys", "Children's activities"],
+    "Household": ["Cleaning supplies", "Laundry", "Furniture", "Appliances", "Kitchen supplies", "Home repairs", "Cleaning service"],
+    "Personal care": ["Haircut", "Toiletries", "Hair care", "Skin care", "Cosmetics", "Hygiene products"],
+    "Shopping": ["Clothing", "Footwear", "Accessories", "Electronics", "Books", "Delivery fee"],
+    "Fitness & hobbies": ["Gym membership", "Sports equipment", "Exercise class", "Craft supplies", "Music lessons"],
+    "Subscriptions": ["Cloud storage", "Streaming service", "Music subscription", "Software licence", "News subscription", "App subscription"],
+    "Entertainment": ["Cinema", "Concert", "Museum", "Games", "Family outing", "Sports tickets"],
+    "Travel": ["Flight", "Hotel", "Car rental", "Visa fee", "Baggage fee", "Sightseeing", "Travel meals"],
+    "Pets": ["Pet food", "Veterinary care", "Grooming", "Pet supplies", "Boarding"],
+    "Gifts & donations": ["Birthday gift", "Wedding gift", "Holiday gift", "Charitable donation", "Community fundraiser"],
+    "Family support": ["Support for parents", "Allowance", "Elder care", "Family assistance"],
+    "Insurance": ["Health insurance", "Life insurance", "Vehicle insurance", "Home insurance", "Travel insurance"],
+    "Taxes & fees": ["Income tax", "Property tax", "Licence renewal", "Passport fee", "Permit fee"],
+    "Banking fees": ["ATM fee", "Account fee", "Card annual fee", "Transfer fee", "Currency exchange fee", "Interest charge"],
+    "Work expenses": ["Office supplies", "Business travel", "Professional membership", "Work equipment", "Coworking space"]
+  },
+  "income": {
+    "Salary": ["Monthly salary", "Weekly pay", "Overtime pay", "Holiday pay", "Commission", "Back pay"],
+    "Bonus": ["Annual bonus", "Performance bonus", "Signing bonus", "Sales incentive"],
+    "Business": ["Product sales", "Service fees", "Online sales", "Business profit"],
+    "Freelance": ["Client payment", "Consulting fee", "Contract work", "Project milestone", "Tutoring"],
+    "Rental income": ["Residential rent", "Commercial rent", "Short-term rental", "Parking rental"],
+    "Investment income": ["Bank interest", "Dividends", "Bond interest", "Royalties"],
+    "Benefits & pension": ["Pension", "Family benefit", "Disability benefit", "Unemployment benefit", "Student grant"],
+    "Refunds": ["Purchase refund", "Tax refund", "Insurance reimbursement", "Work reimbursement", "Cashback"],
+    "Gifts & support": ["Cash gift", "Family support received", "Allowance", "Money received from abroad"],
+    "Other income": ["Sale of used items", "Prize money", "Tips", "Occasional work"]
+  }
+}

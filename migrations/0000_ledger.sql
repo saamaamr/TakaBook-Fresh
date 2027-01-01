@@ -1,0 +1,5 @@
+CREATE TABLE books (
+  owner TEXT PRIMARY KEY NOT NULL,
+  rev INTEGER NOT NULL CHECK(rev > 0),
+  packed BLOB NOT NULL
+);
